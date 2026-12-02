@@ -1,0 +1,18 @@
+baseline,benchmark,status,metric,value
+Baseline A (Untrained Qwen2.5-1.5B-Instruct),all,Not evaluated,,
+Baseline B (7B-14B Untrained Open-Weight),all,Not evaluated,,
+Baseline C (Rule-Based System),task1_indian_100,evaluated,exact_match_accuracy,1.0
+Baseline C (Rule-Based System),task1_indian_100,evaluated,abstention_rate,0.04
+Baseline C (Rule-Based System),task1_medal,Not evaluated,,
+Baseline C (Rule-Based System),task2_bengali,evaluated,avg_flesch_kincaid_grade,6.08
+Baseline C (Rule-Based System),task2_bengali,evaluated,numerical_preservation_rate,1.0
+Baseline C (Rule-Based System),task2_bengali,evaluated,medication_preservation_rate,1.0
+Baseline C (Rule-Based System),task2_bengali,evaluated,warning_preservation_rate,1.0
+Baseline C (Rule-Based System),task2_bengali,evaluated,hallucination_rate,0.0
+Baseline C (Rule-Based System),task2_bengali,evaluated,omission_rate,0.0
+Baseline C (Rule-Based System),task2_hindi,evaluated,avg_flesch_kincaid_grade,6.08
+Baseline C (Rule-Based System),task2_hindi,evaluated,numerical_preservation_rate,1.0
+Baseline C (Rule-Based System),task2_hindi,evaluated,medication_preservation_rate,1.0
+Baseline C (Rule-Based System),task2_hindi,evaluated,warning_preservation_rate,1.0
+Baseline C (Rule-Based System),task2_hindi,evaluated,hallucination_rate,0.0
+Baseline C (Rule-Based System),task2_hindi,evaluated,omission_rate,0.0

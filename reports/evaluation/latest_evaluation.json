@@ -1,0 +1,273 @@
+{
+  "generated_at": "2026-12-02T16:54:32.288828+00:00",
+  "baselines": {
+    "Baseline A (Untrained Qwen2.5-1.5B-Instruct)": {
+      "status": "Not evaluated",
+      "reason": "Run local_llm or Colab notebook 07_model_evaluation.ipynb"
+    },
+    "Baseline B (7B-14B Untrained Open-Weight)": {
+      "status": "Not evaluated",
+      "reason": "Requires >8GB GPU environment (e.g. Colab/Kaggle)"
+    },
+    "Baseline C (Rule-Based System)": {
+      "task1_indian_100": {
+        "model": "Baseline C (Rule-Based)",
+        "dataset": "Indian Clinical 100",
+        "status": "evaluated",
+        "evaluation_type": "automated",
+        "total_items": 100,
+        "exact_match_accuracy": 1.0,
+        "exact_matches": 100,
+        "abstention_rate": 0.04,
+        "per_category_accuracy": {
+          "rehabilitation_vs_lab": 1.0,
+          "frequency_vs_ophthalmology": 1.0,
+          "dosing_frequency": 1.0,
+          "symptoms": 1.0,
+          "clinical_documentation": 1.0,
+          "conditions": 1.0,
+          "vitals": 1.0,
+          "diagnostics": 1.0,
+          "routes_and_orders": 1.0,
+          "ambiguous_insufficient_context": 1.0
+        },
+        "confusion_matrix": {
+          "Physical Therapy": {
+            "Physical Therapy": 2
+          },
+          "Prothrombin Time": {
+            "Prothrombin Time": 2
+          },
+          "Once Daily": {
+            "Once Daily": 3
+          },
+          "Right Eye (Oculus Dexter)": {
+            "Right Eye (Oculus Dexter)": 3
+          },
+          "Twice Daily": {
+            "Twice Daily": 4
+          },
+          "Bipolar Disorder": {
+            "Bipolar Disorder": 1
+          },
+          "Three Times Daily": {
+            "Three Times Daily": 5
+          },
+          "Four Times Daily": {
+            "Four Times Daily": 4
+          },
+          "At Bedtime (Hora Somni)": {
+            "At Bedtime (Hora Somni)": 3
+          },
+          "Hidradenitis Suppurativa": {
+            "Hidradenitis Suppurativa": 1
+          },
+          "If Needed / In Emergency (Si Opus Sit)": {
+            "If Needed / In Emergency (Si Opus Sit)": 3
+          },
+          "As Needed (Pro Re Nata)": {
+            "As Needed (Pro Re Nata)": 2
+          },
+          "Shortness of Breath": {
+            "Shortness of Breath": 4
+          },
+          "History Of": {
+            "History Of": 3
+          },
+          "Complaining Of": {
+            "Complaining Of": 3
+          },
+          "Review": {
+            "Review": 2
+          },
+          "Right Ventricle": {
+            "Right Ventricle": 1
+          },
+          "Type 2 Diabetes Mellitus": {
+            "Type 2 Diabetes Mellitus": 2
+          },
+          "Hypertension": {
+            "Hypertension": 2
+          },
+          "Coronary Artery Disease": {
+            "Coronary Artery Disease": 1
+          },
+          "Myocardial Infarction": {
+            "Myocardial Infarction": 1
+          },
+          "Chronic Kidney Disease": {
+            "Chronic Kidney Disease": 1
+          },
+          "Acute Kidney Injury": {
+            "Acute Kidney Injury": 1
+          },
+          "Chronic Obstructive Pulmonary Disease": {
+            "Chronic Obstructive Pulmonary Disease": 1
+          },
+          "Tuberculosis": {
+            "Tuberculosis": 1
+          },
+          "Urinary Tract Infection": {
+            "Urinary Tract Infection": 1
+          },
+          "Blood Pressure": {
+            "Blood Pressure": 2
+          },
+          "Heart Rate": {
+            "Heart Rate": 2
+          },
+          "Respiratory Rate": {
+            "Respiratory Rate": 1
+          },
+          "Recovery Room": {
+            "Recovery Room": 1
+          },
+          "Complete Blood Count": {
+            "Complete Blood Count": 1
+          },
+          "Liver Function Test": {
+            "Liver Function Test": 1
+          },
+          "Kidney Function Test": {
+            "Kidney Function Test": 1
+          },
+          "Electrocardiogram": {
+            "Electrocardiogram": 1
+          },
+          "Chest X-Ray": {
+            "Chest X-Ray": 1
+          },
+          "Ultrasonography": {
+            "Ultrasonography": 1
+          },
+          "Arterial Blood Gas": {
+            "Arterial Blood Gas": 1
+          },
+          "Glycated Hemoglobin": {
+            "Glycated Hemoglobin": 1
+          },
+          "Intravenous": {
+            "Intravenous": 1
+          },
+          "Intramuscular": {
+            "Intramuscular": 1
+          },
+          "Subcutaneous": {
+            "Subcutaneous": 1
+          },
+          "Nothing By Mouth (Nil Per Os)": {
+            "Nothing By Mouth (Nil Per Os)": 1
+          },
+          "Immediately (Statim)": {
+            "Immediately (Statim)": 1
+          },
+          "Outpatient Department": {
+            "Outpatient Department": 1
+          },
+          "Intensive Care Unit": {
+            "Intensive Care Unit": 1
+          },
+          "Left Eye (Oculus Sinister)": {
+            "Left Eye (Oculus Sinister)": 1
+          },
+          "Both Eyes (Oculus Uterque)": {
+            "Both Eyes (Oculus Uterque)": 1
+          },
+          "Before Meals (Ante Cibum)": {
+            "Before Meals (Ante Cibum)": 1
+          },
+          "After Meals (Post Cibum)": {
+            "After Meals (Post Cibum)": 1
+          },
+          "By Mouth (Per Os)": {
+            "By Mouth (Per Os)": 1
+          },
+          "Known Case Of": {
+            "Known Case Of": 1
+          },
+          "No Abnormality Detected": {
+            "No Abnormality Detected": 1
+          },
+          "Within Normal Limits": {
+            "Within Normal Limits": 1
+          },
+          "Cerebrovascular Accident": {
+            "Cerebrovascular Accident": 1
+          },
+          "Costovertebral Angle": {
+            "Costovertebral Angle": 1
+          },
+          "Deep Vein Thrombosis": {
+            "Deep Vein Thrombosis": 1
+          },
+          "Gastroesophageal Reflux Disease": {
+            "Gastroesophageal Reflux Disease": 1
+          },
+          "Benign Prostatic Hyperplasia": {
+            "Benign Prostatic Hyperplasia": 1
+          },
+          "Computed Tomography": {
+            "Computed Tomography": 1
+          },
+          "Magnetic Resonance Imaging": {
+            "Magnetic Resonance Imaging": 1
+          },
+          "Peripheral Capillary Oxygen Saturation": {
+            "Peripheral Capillary Oxygen Saturation": 1
+          },
+          "Discharge Against Medical Advice": {
+            "Discharge Against Medical Advice": 1
+          },
+          "Follow Up": {
+            "Follow Up": 1
+          },
+          "AMBIGUOUS": {
+            "AMBIGUOUS": 4
+          }
+        },
+        "failure_cases": [],
+        "timestamp": "2026-12-02T16:54:31.998443+00:00"
+      },
+      "task1_medal": {
+        "status": "Not evaluated",
+        "reason": "Download MeDAL dataset first"
+      },
+      "task2_bengali": {
+        "model": "Baseline C (Rule-Based)",
+        "dataset": "Synthetic Task 2",
+        "target_language": "Bengali",
+        "status": "evaluated",
+        "evaluation_type": "automated",
+        "clinician_adjudication_status": "Pending manual clinician review",
+        "total_items": 6,
+        "avg_flesch_kincaid_grade": 6.08,
+        "readability_limitations": "Flesch-Kincaid Grade Level is calibrated for standard US English syllable/sentence structures. For Indian English clinical notes (which retain drug names like 'Pantoprazole' and abbreviations), FKGL can overestimate difficulty, and it is NOT applicable to Bengali or Hindi scripts.",
+        "numerical_preservation_rate": 1.0,
+        "medication_preservation_rate": 1.0,
+        "warning_preservation_rate": 1.0,
+        "hallucination_rate": 0.0,
+        "omission_rate": 0.0,
+        "failure_cases": [],
+        "timestamp": "2026-12-02T16:54:32.288107+00:00"
+      },
+      "task2_hindi": {
+        "model": "Baseline C (Rule-Based)",
+        "dataset": "Synthetic Task 2",
+        "target_language": "Hindi",
+        "status": "evaluated",
+        "evaluation_type": "automated",
+        "clinician_adjudication_status": "Pending manual clinician review",
+        "total_items": 6,
+        "avg_flesch_kincaid_grade": 6.08,
+        "readability_limitations": "Flesch-Kincaid Grade Level is calibrated for standard US English syllable/sentence structures. For Indian English clinical notes (which retain drug names like 'Pantoprazole' and abbreviations), FKGL can overestimate difficulty, and it is NOT applicable to Bengali or Hindi scripts.",
+        "numerical_preservation_rate": 1.0,
+        "medication_preservation_rate": 1.0,
+        "warning_preservation_rate": 1.0,
+        "hallucination_rate": 0.0,
+        "omission_rate": 0.0,
+        "failure_cases": [],
+        "timestamp": "2026-12-02T16:54:32.288826+00:00"
+      }
+    }
+  }
+}

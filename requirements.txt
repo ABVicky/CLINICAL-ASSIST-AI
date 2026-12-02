@@ -1,0 +1,34 @@
+# Core Backend
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.30.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.5.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+pyyaml>=6.0.2,<7.0.0
+httpx>=0.27.0,<1.0.0
+
+# AI / ML Core (PyTorch + Hugging Face)
+torch>=2.4.0,<2.7.0
+transformers>=4.45.0,<5.0.0
+datasets>=3.0.0,<4.0.0
+peft>=0.13.0,<1.0.0
+trl>=0.11.0,<1.0.0
+accelerate>=1.0.0,<2.0.0
+sentencepiece>=0.2.0,<1.0.0
+safetensors>=0.4.5,<1.0.0
+huggingface-hub>=0.25.0,<1.0.0
+
+# Quantization (bitsandbytes is primarily for Linux/CUDA; guarded in code for macOS/CPU)
+bitsandbytes>=0.44.0; sys_platform == "linux"
+
+# Data Science, Evaluation & Readability
+scikit-learn>=1.5.0,<2.0.0
+pandas>=2.2.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+evaluate>=0.4.3,<1.0.0
+textstat>=0.7.4,<1.0.0
+matplotlib>=3.9.0,<4.0.0
+
+# Testing
+pytest>=8.3.0,<9.0.0
+pytest-asyncio>=0.24.0,<1.0.0

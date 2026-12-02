@@ -1,0 +1,49 @@
+# LoRA / QLoRA Training Configuration
+seed: 42
+
+lora:
+  r: 16
+  lora_alpha: 32
+  lora_dropout: 0.05
+  bias: "none"
+  task_type: "CAUSAL_LM"
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+qlora:
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_compute_dtype: "bfloat16"
+  bnb_4bit_use_double_quant: true
+
+task1_training:
+  dataset_dir: "./datasets/train/task1"
+  val_dir: "./datasets/validation/task1"
+  output_dir: "./models/task1/abbreviation_lora"
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  max_seq_length: 512
+  logging_steps: 10
+  eval_steps: 50
+  save_steps: 100
+
+task2_training:
+  dataset_dir: "./datasets/train/task2"
+  val_dir: "./datasets/validation/task2"
+  output_dir: "./models/task2/simplification_lora"
+  num_train_epochs: 3
+  per_device_train_batch_size: 2
+  gradient_accumulation_steps: 8
+  learning_rate: 1.5e-4
+  max_seq_length: 1024
+  logging_steps: 10
+  eval_steps: 50
+  save_steps: 100

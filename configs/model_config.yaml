@@ -1,0 +1,29 @@
+# Model & Inference Configuration
+base_model:
+  name: "Qwen/Qwen2.5-1.5B-Instruct"
+  local_path: "./models/base/Qwen2.5-1.5B-Instruct"
+  license: "Apache-2.0"
+  parameter_count: "1.54B"
+  max_gpu_memory_gb: 8.0
+  supported_alternatives:
+    - "Qwen/Qwen2.5-3B-Instruct" # QLoRA only, verify memory <= 8GB
+    - "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+adapters:
+  task1_abbreviation:
+    name: "task1_abbreviation_lora"
+    local_path: "./models/task1/abbreviation_lora"
+    task: "contextual_abbreviation_resolution"
+  task2_simplification:
+    name: "task2_simplification_lora"
+    local_path: "./models/task2/simplification_lora"
+    task: "clinical_instruction_simplification"
+
+inference:
+  device: "auto" # auto | cuda | mps | cpu
+  quantization: "none" # none | 4bit | 8bit
+  max_new_tokens: 512
+  temperature: 0.1
+  top_p: 0.9
+  do_sample: false
+  offline_mode: true

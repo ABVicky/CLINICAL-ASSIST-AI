@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & Secrets
+.env
+.env.local
+*.pem
+*.key
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Model Weights & Checkpoints (never commit large weights)
+models/base/*
+models/task1/*
+models/task2/*
+!models/base/.gitkeep
+!models/task1/.gitkeep
+!models/task2/.gitkeep
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Datasets (never commit large or real patient datasets)
+datasets/raw/*
+datasets/processed/*
+datasets/train/*
+datasets/validation/*
+datasets/test/*
+!datasets/raw/.gitkeep
+!datasets/processed/.gitkeep
+!datasets/train/.gitkeep
+!datasets/validation/.gitkeep
+!datasets/test/.gitkeep
+# Keep custom_indian_test and sample synthetic data if small & public
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/
+*.log
